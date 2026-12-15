@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ozan Eren
 
-<!--
-**ozaninit/ozaninit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems & Technologies Student
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an undergraduate student at Trakya University, interested in software development, database systems and data analytics.
+
+## Technical Interests
+
+- Software Development
+- C# and .NET
+- SQL and Database Systems
+- Data Analytics
+- Git and Version Control
+
+## Currently
+
+- Pursuing a bachelor's degree
+- Improving my programming skills
+- Building my developer portfolio
+
+---
+
+*Always learning. Always building.*
